@@ -1,0 +1,42 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;/* nao deixe o elemento sair do lugar, ele fixa o tamanho da caixa - exemplos que vimos de border, margin e padding aumentando as dimensoes do elemento*/
+}
+body{
+    background-color: black;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: left;
+    background-image: url(img/ChatGPT\ Image\ 28\ de\ abr.\ de\ 2026\,\ 15_06_10.png);
+}
+.main{
+    width: 45%  ;
+    padding: 20px;
+    background-color: rgb(236, 109, 5);
+    position: relative;
+    border: 1px solid rgb(188, 69, 18);
+    border-radius: 20px;
+    box-shadow: black;
+    border-top: 3px dashed #ff8400;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    animation: samuel 5s infinite;
+    
+    }
+    @keyframes samuel{
+        40% {background-color: rgb(255, 30, 0);}
+        50%{background-color: chocolate;}
+        60%{background-color: indigo;}
+    }
+img{
+    width: 100%;
+    height: auto;
+    margin: bottom 40px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 10px rgb(0, 0, 0, 0.5);
+}
+h1{
+    padding:10px;
+}
+
